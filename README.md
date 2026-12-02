@@ -43,6 +43,12 @@ Excel Analytics Dashboard
 | Average Delivered Order Value | INR 8,491.79 |
 | Delivery Rate | 80.55% |
 
+## Excel Sales Dashboard
+
+![E-Commerce Sales Dashboard](dashboard.png)
+
+The dashboard visualizes total revenue, total orders, average order value, delivery performance, monthly revenue trends, category-wise sales and city-wise sales.
+
 ## Key Features
 
 ### Python Data Processing
