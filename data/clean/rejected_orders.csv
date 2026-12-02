@@ -1,0 +1,4 @@
+order_id,customer_id,product_id,order_date,quantity,status
+1,471,9,2025-11-15,5,Delivered
+6001,1,1,2025-01-01,-1,Delivered
+6002,999,1,2025-01-01,2,Delivered
